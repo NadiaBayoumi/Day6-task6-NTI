@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 6 CRUDS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Simple CRUDS Application</h1>
+<h3>By: Nadia Bayoumi</h3>
+  <!--form-->
+  <form id="entry-form">
+    <input type="text" id="name" placeholder="Name">
+    <input type="text" id="description" placeholder="Description">
+    <input type="text" id="category" placeholder="Category">
+    <button type="submit">Save</button>
+  </form>
+
+  <!--search-->
+  <input type="text" id="search" placeholder="Search..." style="margin-top:10px; ">
+
+  <table border="1" style="margin-top:15px; width:100%;">
+    <thead>
+      <tr>
+        <th>#</th>
+        <th>Name</th>
+        <th>Description</th>
+        <th>Category</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="table-body"></tbody>
+  </table>
+
+  <script src="main.js"></script>
+</body>
+</html>
